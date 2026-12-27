@@ -37,10 +37,10 @@ jobs:
 
       - name: Fix index.html
         run: |
-          sed -i 's|<base href="/" />|<base href="/Koreny-PoC/" />|g' publish/wwwroot/Koreny-PoC/index.html
+          sed -i 's|<base href="/" />|<base href="/Koreny/" />|g' publish/wwwroot/Koreny/index.html
           # Od .NET 11 SDK placeholdery (blazor.webassembly#[.{fingerprint}].js) rozepíše samo.
           # Kdyby některý zůstal, stránka by v prohlížeči nenaběhla — radši shodit build.
-          if grep -n '#\[' publish/wwwroot/Koreny-PoC/index.html; then
+          if grep -n '#\[' publish/wwwroot/Koreny/index.html; then
             echo "::error::index.html obsahuje nerozepsaný placeholder"
             exit 1
           fi

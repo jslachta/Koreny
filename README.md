@@ -122,5 +122,5 @@ MIT — používejte, upravujte, sdílejte.
 ## Přispívání
 
 Projekt je v raném stádiu. Chyby a návrhy hlaste přes
-[GitHub Issues](https://github.com/jslachta/Koreny-PoC/issues).
+[GitHub Issues](https://github.com/jslachta/Koreny/issues).
 Pull requesty vítány.
